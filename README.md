@@ -1,1 +1,2 @@
-# my-first-repo open SpendWise https://app.netlify.com/projects/majestic-malabi-abe9bf/overview
+# my-first-repo open SpendWise AI https://majestic-malabi-abe9bf.netlify.app
+
